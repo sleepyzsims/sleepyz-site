@@ -1,0 +1,27 @@
+{
+  "name": "Happy Birthday Collection",
+  "image": "https://cdn.imgchest.com/files/00d9e7467feb.png",
+  "ages": [
+    "adult",
+    "child",
+    "toddler",
+    "infant"
+  ],
+  "item": [
+    "hair",
+    "clothes",
+    "accessory"
+  ],
+  "types": [
+    "conversion",
+    "new"
+  ],
+  "hair_type": [
+    "updo",
+    "straight",
+    "curly/wavy"
+  ],
+  "description": "new meshes + adult to all kid conversions",
+  "creator": "Various creators (listed on post)",
+  "download": "https://www.tumblr.com/sleepyz-sims/834038082536882176/hbd"
+}
