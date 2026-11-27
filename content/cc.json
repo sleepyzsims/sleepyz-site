@@ -27,6 +27,27 @@
       "description": "all items"
     },
     {
+      "name": "Rin Hair",
+      "image": "https://cdn.imgchest.com/files/4c8d29476be6.png",
+      "ages": [
+        "toddler"
+      ],
+      "item": [
+        "hair"
+      ],
+      "types": [
+        "conversion"
+      ],
+      "hair_type": [
+        "updo",
+        "straight"
+      ],
+      "description": "adult to toddler conv.",
+      "creator": "madlen",
+      "creator_url": "https://madlensims.tumblr.com/",
+      "download": "https://www.tumblr.com/sleepyz-sims/834478096816242688/madlen3"
+    },
+    {
       "name": "Happy Birthday Collection",
       "image": "https://cdn.imgchest.com/files/00d9e7467feb.png",
       "ages": [
