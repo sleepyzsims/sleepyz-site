@@ -27,6 +27,21 @@
       "description": "all items"
     },
     {
+      "name": "Melody Dress",
+      "image": "/assets/uploads/12-11-26_3-43-20 pm.png",
+      "ages": [
+        "child"
+      ],
+      "item": [
+        "clothes"
+      ],
+      "types": [
+        "new"
+      ],
+      "description": "new mesh",
+      "download": "https://sleepyz-sims.tumblr.com/post/835766986811277312/melody"
+    },
+    {
       "name": "Christmas Pajamas + Pose",
       "image": "/assets/uploads/12-03-26_2-45-38 pm.png",
       "ages": [
