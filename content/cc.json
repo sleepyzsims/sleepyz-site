@@ -27,6 +27,24 @@
       "description": "all items"
     },
     {
+      "name": "Christmas Pajamas + Pose",
+      "image": "/assets/uploads/12-03-26_2-45-38 pm.png",
+      "ages": [
+        "adult",
+        "child",
+        "toddler",
+        "infant"
+      ],
+      "item": [
+        "clothes"
+      ],
+      "types": [
+        "new"
+      ],
+      "description": "new mesh for all ages",
+      "download": "https://sleepyz-sims.tumblr.com/post/835024615507165184/christmas1"
+    },
+    {
       "name": "Moumou Shoulder Bag",
       "image": "https://cdn.imgchest.com/files/229a28672064.png",
       "ages": [
