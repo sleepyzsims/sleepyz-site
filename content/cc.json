@@ -27,6 +27,21 @@
       "description": "all items"
     },
     {
+      "name": "Aisha Dress",
+      "image": "/assets/uploads/12-13-26_6-30-45 pm-copy.png",
+      "ages": [
+        "toddler"
+      ],
+      "item": [
+        "clothes"
+      ],
+      "types": [
+        "new"
+      ],
+      "description": "new mesh",
+      "download": "https://sleepyz-sims.tumblr.com/post/836001704196653056/aisha"
+    },
+    {
       "name": "Broadway Shirt",
       "image": "/assets/uploads/12-11-26_3-52-11 pm.png",
       "ages": [
