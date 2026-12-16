@@ -27,6 +27,28 @@
       "description": "all items"
     },
     {
+      "name": "Mindy Hair",
+      "image": "/assets/uploads/12-15-26_11-28-36 pm.png",
+      "ages": [
+        "child",
+        "toddler",
+        "infant"
+      ],
+      "item": [
+        "hair"
+      ],
+      "types": [
+        "conversion"
+      ],
+      "hair_type": [
+        "straight"
+      ],
+      "description": "adult to all kids conv.",
+      "creator": "twisted-cat",
+      "creator_url": "https://twisted-cat.tumblr.com/",
+      "download": "https://www.tumblr.com/sleepyz-sims/836174934684385280/mindy"
+    },
+    {
       "name": "Loud Top + Skirt",
       "image": "/assets/uploads/12-13-26_9-35-18 pm-copy.png",
       "ages": [
