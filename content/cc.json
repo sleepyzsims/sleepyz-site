@@ -27,6 +27,21 @@
       "description": "all items"
     },
     {
+      "name": "Bianca Outfit",
+      "image": "/assets/uploads/12-17-26_11-10-50 am.png",
+      "ages": [
+        "child"
+      ],
+      "item": [
+        "clothes"
+      ],
+      "types": [
+        "new"
+      ],
+      "description": "new mesh",
+      "download": "https://www.tumblr.com/sleepyz-sims/836269850313801728/bianca"
+    },
+    {
       "name": "Mindy Hair",
       "image": "/assets/uploads/12-15-26_11-28-36 pm.png",
       "ages": [
