@@ -27,6 +27,21 @@
       "description": "all items"
     },
     {
+      "name": "Jean Jacket & Embroidered Shorts",
+      "image": "/assets/uploads/12-18-26_11-36-10 pm-copy.png",
+      "ages": [
+        "child"
+      ],
+      "item": [
+        "clothes"
+      ],
+      "types": [
+        "new"
+      ],
+      "description": "new mesh",
+      "download": "https://www.tumblr.com/sleepyz-sims/836447181008470016/jean"
+    },
+    {
       "name": "Faux Fur Boleros",
       "image": "/assets/uploads/12-15-26_11-39-53 pm-copy.png",
       "ages": [
