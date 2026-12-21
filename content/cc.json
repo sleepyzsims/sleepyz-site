@@ -27,6 +27,22 @@
       "description": "all items"
     },
     {
+      "name": "Maysilee Dress",
+      "image": "/assets/uploads/12-20-26_1-14-23 am-copy.png",
+      "ages": [
+        "adult",
+        "child"
+      ],
+      "item": [
+        "clothes"
+      ],
+      "types": [
+        "new"
+      ],
+      "description": "new mesh",
+      "download": "https://www.tumblr.com/sleepyz-sims/836547972750835712/maysilee"
+    },
+    {
       "name": "Jean Jacket & Embroidered Shorts",
       "image": "/assets/uploads/12-18-26_11-36-10 pm-copy.png",
       "ages": [
