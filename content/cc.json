@@ -27,6 +27,21 @@
       "description": "all items"
     },
     {
+      "name": "Silka Outfit",
+      "image": "/assets/uploads/12-21-26_11-31-44 pm.png",
+      "ages": [
+        "adult"
+      ],
+      "item": [
+        "clothes"
+      ],
+      "types": [
+        "new"
+      ],
+      "description": "new mesh",
+      "download": "https://www.tumblr.com/sleepyz-sims/836693605902090240/silka"
+    },
+    {
       "name": "Maysilee Dress",
       "image": "/assets/uploads/12-20-26_1-14-23 am-copy.png",
       "ages": [
