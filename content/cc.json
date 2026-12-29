@@ -27,6 +27,22 @@
       "description": "all items"
     },
     {
+      "name": "Training Outfit",
+      "image": "/assets/uploads/12-25-26_2-50-51 am.png",
+      "ages": [
+        "adult",
+        "child"
+      ],
+      "item": [
+        "clothes"
+      ],
+      "types": [
+        "new"
+      ],
+      "description": "new mesh",
+      "download": "https://sleepyz-sims.tumblr.com/post/836967363872210944/sotr"
+    },
+    {
       "name": "Silka Outfit",
       "image": "/assets/uploads/12-21-26_11-31-44 pm.png",
       "ages": [
