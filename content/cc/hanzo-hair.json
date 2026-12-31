@@ -1,0 +1,21 @@
+{
+  "name": "Hanzo Hair",
+  "image": "/assets/uploads/12-30-26_12-11-05 am.png",
+  "ages": [
+    "child",
+    "toddler"
+  ],
+  "item": [
+    "hair"
+  ],
+  "types": [
+    "conversion"
+  ],
+  "hair_type": [
+    "straight"
+  ],
+  "description": "adult to child/toddler conv.",
+  "creator": "wistfulcastle",
+  "creator_url": "https://wistfulpoltergeist.tumblr.com/",
+  "download": "https://www.tumblr.com/sleepyz-sims/837487191915692032/wistfulcastle"
+}
